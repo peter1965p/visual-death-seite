@@ -1,0 +1,2 @@
+#!/bin/sh
+PYTHONPATH=/usr/lib/visual-death-seite exec /usr/bin/python3 -m vdseite "$@"

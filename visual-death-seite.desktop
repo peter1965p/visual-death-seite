@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Visual Death Seite
+GenericName=Webseiten-Baukasten
+Comment=Webseiten aus Bausteinen bauen, Live-Vorschau, als fertige statische Seite exportieren
+Exec=visual-death-seite %f
+Icon=visual-death-seite
+Terminal=false
+Categories=Development;Network;WebDevelopment;
+Keywords=webseite;homepage;baukasten;website;html;rapidweaver;iweb;
+StartupWMClass=visual-death-seite
